@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset Timeout Example</title>
+</head>
+<body>
+    <button class="js-cart-button" onclick="addToCart()">Add to cart</button>
+    <p class="added"></p>
+
+    <script>
+        let added = document.querySelector('.added');
+        let timeoutId;
+
+        function addToCart() {
+            added.innerHTML = 'Added';
+
+            clearTimeout(timeoutId);
+
+            timeoutId = setTimeout(function() {
+                added.innerHTML = '';
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

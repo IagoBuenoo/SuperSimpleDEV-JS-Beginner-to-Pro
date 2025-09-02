@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .game {
+            color: black;
+            background-color: 25, 25, 25;
+            border: none;
+            border-radius: 5px;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .is-toggled {
+            color: white;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <button class="game">Gaming</button>
+
+    <script>
+        document.querySelector('.game').addEventListener('click', turnOnOrOff)
+
+        function turnOnOrOff() {
+            let button = document.querySelector('.game')
+            if (!button.classList.contains('is-toggled')) {
+                document.querySelector('.game').classList.add('is-toggled')
+            } else {
+                document.querySelector('.game').classList.remove('is-toggled')  
+            }      
+        }
+    </script>
+</body>
+</html>

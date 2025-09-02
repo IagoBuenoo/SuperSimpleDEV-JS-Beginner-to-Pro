@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let apples = 0
+        let grapes = 0
+
+        function countWords(words) {
+
+            for (let i = 0; i < words.length; i++) {
+                if (words[i] === 'apple') {
+                    apples++
+                } else if (words[i] === 'grape') {
+                    grapes++
+                }
+            }
+
+            return { apples, grapes };
+
+            console.log(`apple: ${apples}, grape: ${grapes}`)
+        }
+
+        const result = countWords(['apple', 'grape', 'apple', 'apple', 'grape'])
+
+        console.log(`apple: ${result.apples}, grape: ${result.grapes}`)
+    </script>
+</body>
+</html>

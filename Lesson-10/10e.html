@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .button {
+            color: black;
+            background-color: gray;
+            border: none;
+            border-radius: 5px;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .is-toggled {
+            color: white;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <button class="button" onclick="toggleButton(this)">Gaming</button>
+    <button class="button" onclick="toggleButton(this)">Music</button>
+    <button class="button" onclick="toggleButton(this)">Tech</button>
+
+    <script>
+        function toggleButton(element) {
+            if (!element.classList.contains('is-toggled')) {
+                element.classList.add('is-toggled')
+            } else {
+                element.classList.remove('is-toggled')  
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert temperature</title>
+</head>
+<body>
+    <p>Celsius to Fahrenheit</p>
+    <input type="number" name="celsius" id="celsius">
+    <button id="btn-res">Convert</button>
+    <p id="res"></p>
+
+    <script>
+        document.getElementById('btn-res').addEventListener('click', convertToFahrenheit)
+
+        function convertToFahrenheit() {
+            let celsius = document.getElementById('celsius').value
+            let fahrenheit = ''
+
+            fahrenheit = (celsius * 9/5) + 32
+            res.innerHTML = `${celsius}&deg; C &rarr; ${fahrenheit}&deg; F`
+        }
+    </script>
+</body>
+</html>

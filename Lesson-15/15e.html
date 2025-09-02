@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script type="module">
+        import dayjs from 'https://unpkg.com/supersimpledev@8.5.0/dayjs/esm/index.js';
+
+        function isWeekend(date) {
+            const today = dayjs(date);
+
+            const dayOfWeek = today.format('dddd')
+
+            return dayOfWeek === 'Saturday' || dayOfWeek === 'Sunday';
+        }
+
+        console.log(isWeekend('2025-08-10')); // true (Sunday)
+        console.log(isWeekend('2025-08-12')); // false (Tuesday)
+    </script>
+</body>
+</html>

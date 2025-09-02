@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arrayPlus = []
+
+        function addOne(array) {
+            let newArray = []
+            for (let i = 0; i < array.length; i++) {
+                const num = array[i]
+                newArray.push(num + 1)
+            }
+
+            arrayPlus.push(newArray)
+        }
+
+        addOne([1, 2, 3])
+        addOne([-2, -1, 0, 99])
+
+        console.log(arrayPlus)
+    </script>
+</body>
+</html>

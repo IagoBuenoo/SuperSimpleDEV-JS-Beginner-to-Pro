@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert temperature</title>
+</head>
+<body>
+    <p id="fahrenheit"></p>
+    <p id="celsius"></p>
+
+    <script>
+        function convertTemperature(degrees, unit) {
+            if (unit === 'C') {
+                return ((degrees * 9 / 5) + 32)
+            } else {
+                return ((degrees - 32) * 5 / 9)
+            }
+        }
+
+        let fahrenheit = convertTemperature(25, 'C')
+        let celsius = convertTemperature(86, 'F')
+
+        document.getElementById('fahrenheit').innerHTML = `Temperature: ${fahrenheit}&deg; F`
+        document.getElementById('celsius').innerHTML = `Temperature: ${celsius}&deg; C`
+
+    </script>
+</body>
+</html>

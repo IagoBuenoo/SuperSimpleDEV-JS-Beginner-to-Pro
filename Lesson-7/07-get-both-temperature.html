@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert temperature</title>
+</head>
+<body>
+    <label for="temperature">Choose your temperature: </label>
+    <input type="radio" name="temperature" id="celsius">Celsius
+    <input type="radio" name="temperature" id="fahrenheit">Fahrenheit<br>
+    <input type="number" name="number" id="number">
+    <button id="btn-convert">Convert</button>
+    <p id="res"></p>
+    
+    <script>
+        document.getElementById('btn-convert').addEventListener('click', convert)
+
+        function convert() {
+            let temperature = document.getElementsByName('temperature')
+            let number = document.getElementById('number').value
+            let res = document.getElementById('res')
+
+            let result = ''
+
+            if (temperature[0].checked) {
+                result = ((number * 9/5) + 32)
+                res.innerHTML = `${result}&deg F`
+            } else {
+                result = ((number - 32) * 5/9)
+                res.innerHTML = `${result}&deg C`
+            }
+        }
+    </script>
+</body>
+</html>

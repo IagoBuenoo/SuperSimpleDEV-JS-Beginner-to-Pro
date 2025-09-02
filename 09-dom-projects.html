@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Projects</title>
+</head>
+<body>
+    <p>YouTube Subscribe Button</p>
+    <button id="sub">Subscribe</button>
+
+    <p>Amazon Shipping Calculator</p>
+    <p>Orders under $40 = +$10 shipping</p>
+    <p>Orders over $40 = FREE shipping</p>
+
+    <input type="number" class="js-input" placeholder="Cost of order" onkeydown="
+        handleCostKeyDown(event)
+    ">
+    <button class="js-calc">Calculate</button>
+
+    <p class="js-result"></p>
+
+    <p>Rock Paper Scissors</p>
+    <a href="http://127.0.0.1:5500/09-rock-paper-scissors.html">Click here</a>
+
+    <script>
+        document.querySelector('#sub').addEventListener('click', subscribe)
+
+        function subscribe() {
+            const buttonElement = document.querySelector('#sub')
+
+            if (buttonElement.innerText === 'Subscribe') {
+                buttonElement.innerHTML = 'Subscribed'
+            } else {
+                buttonElement.innerHTML = 'Subscribe'
+            }
+        }
+
+        document.querySelector('.js-calc').addEventListener('click', calculate)
+
+        function handleCostKeyDown(event) {
+           if (event.key === 'Enter') {
+                calculate()
+            }    
+        }
+
+        function calculate() {
+            const inputElement = document.querySelector('.js-input')
+            let numberElement = Number(inputElement.value)
+            const result = document.querySelector('.js-result')
+
+            if (numberElement < 40 ) {
+                numberElement += 10
+            }
+
+            result.innerHTML = `$${numberElement}`
+        }
+
+    </script>
+</body>
+</html>
